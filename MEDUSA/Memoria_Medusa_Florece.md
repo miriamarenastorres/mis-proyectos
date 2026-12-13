@@ -1,5 +1,5 @@
 # MEMORIA DEL PROYECTO MEDUSA FLORECE
-**Contexto para Claude · Actualizado el 13 de diciembre de 2026, 17:30**
+**Contexto para Claude · Actualizado el 13 de diciembre de 2026, 18:00**
 
 ## Cómo usar este documento
 
@@ -95,3 +95,7 @@ Para normas, impuestos, etiquetado, comercio electrónico o precios de plataform
 ## Lo que NO forma parte de este proyecto
 
 AMAE Reflexología Emocional e Integrativa y la asociación «ASI Existimos, Voces que Renacen» son proyectos separados. Solo se mencionan aquí para que no se mezclen con la tienda.
+
+## Registro de sesiones
+
+- **13/12/2026 (sesión de trabajo en la web):** Miriam quiere seguir trabajando la web. Esta memoria estaba en otra rama del repositorio y no se veía al empezar, así que se ha llevado a la rama de trabajo. **Petición de Miriam:** que la memoria recoja siempre lo que se habla. Para eso se ha creado `CLAUDE.md` en la raíz del repositorio, con la instrucción de leer y actualizar la memoria en cada sesión. Siguiente paso, sin decidir todavía: añadir los productos de AW Artisan o escribir «Nuestra historia».
